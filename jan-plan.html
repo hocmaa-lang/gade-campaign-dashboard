@@ -226,7 +226,7 @@ function render(){
   kpis(); $('#camps').innerHTML=P.camps.map(campCard).join(''); google(); if(typeof paintChips==='function'&&window.__rdy)paintChips(); window.__rdy=1;
 }
 $('#win').addEventListener('click',e=>{const b=e.target.closest('button');if(b){W=b.dataset.w;render();}});
-if(PO){document.querySelector('.bar').style.display='none';document.querySelector('header .sub').textContent='מה רץ, למי זה מוצג ואיזו מדיה. לחיצה על כל תמונה או סרטון פותחת אותם, עם אישור והערות.';document.querySelector('header .links').style.display='none';}
+if(PO){document.querySelector('.bar').style.display='none';document.querySelector('header .sub').textContent='מה רץ, למי זה מוצג ואיזו מדיה. לחיצה על כל תמונה או סרטון פותחת אותם, עם אישור והערות.';{const _l=document.querySelector('header .links');if(_l)_l.remove();}}
 const il=PO?'':new Intl.DateTimeFormat('he-IL',{timeZone:'Asia/Jerusalem',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'}).format(new Date(M.pulled&&M.pulled.meta?M.pulled.meta:M.generated));
 if(!PO)$('#fresh').textContent=`רענון אחרון: ${il} שעון ישראל · מטא עד ${M.fresh.meta} · גוגל עד ${M.fresh.google}`;
 $('#foot').innerHTML=PO?`התוכנית עודכנה ב־${esc(P.updated)}. סטטוס המדיה מתעדכן ידנית.`:`התוכנית עודכנה ב־${esc(P.updated)}. הנתונים: מטא וגוגל דרך Windsor, הזמנות מהאתר דרך Klaviyo. רמזור: ירוק = ביעד, כתום = קרוב, אדום = רחוק מהיעד. סטטוס המדיה מתעדכן ידנית.`;
