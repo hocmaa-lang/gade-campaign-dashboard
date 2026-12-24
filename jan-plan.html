@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GA-DE · תוכנית ינואר 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF4E8;--ink:#141414;--mut:#6b6459;--yel:#F7D54A;--red:#E05A47;--grn:#2E9E6A;--org:#E8A23A;--sh:4px 4px 0 var(--ink)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Rubik,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:14px;padding:22px 24px 60px;max-width:1280px;margin:0 auto;line-height:1.45}
+.num{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{width:42px;height:42px;border-radius:50%;background:var(--yel);border:2px solid var(--ink);display:grid;place-items:center;font-weight:900;font-size:19px}
+h1{font-size:24px;font-weight:900}.sub{color:var(--mut);font-size:13px}
+.links{margin-inline-start:auto;display:flex;gap:8px;flex-wrap:wrap}
+.links a{border:2px solid var(--ink);border-radius:20px;padding:4px 12px;font-weight:700;font-size:12px;color:var(--ink);background:#fff;text-decoration:none}
+.bar{display:flex;gap:10px;margin:18px 0 8px;align-items:center;flex-wrap:wrap}
+.seg{display:flex;border:2px solid var(--ink);border-radius:10px;overflow:hidden;background:#fff}
+.seg button{border:0;background:none;padding:7px 14px;font:600 13px Rubik;cursor:pointer;border-inline-start:2px solid var(--ink)}.seg button:first-child{border-inline-start:0}
+.seg button.on{background:var(--yel)}
+.fresh{font-size:12px;color:var(--mut);margin-inline-start:auto}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.k{background:#fff;border:2px solid var(--ink);border-radius:14px;box-shadow:var(--sh);padding:14px 16px}
+.k .l{font-size:12.5px;color:var(--mut);font-weight:600}.k .v{font-size:28px;font-weight:900;margin:4px 0 2px}.k .s{font-size:12px;color:var(--mut)}
+.box{background:#fff;border:2px solid var(--ink);border-radius:14px;box-shadow:var(--sh);padding:16px 18px;margin-top:18px}
+h2{font-size:17px;font-weight:800;margin-bottom:10px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}h2 small{font-weight:500;font-size:12px;color:var(--mut)}
+/* timeline */
+.tl{position:relative;margin-top:6px}
+.days{display:grid;grid-template-columns:repeat(31,1fr);font-size:10.5px;color:var(--mut);text-align:center;border-bottom:1px solid #e6dccb;padding-bottom:3px;direction:ltr}
+.days span.we{color:#b0456a;font-weight:700}
+.lanes{position:relative;direction:ltr}
+.lane{position:relative;height:26px;margin-top:5px}
+.dl{position:absolute;top:0;height:24px;border-radius:7px;color:#fff;font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 6px;border:2px solid var(--ink);direction:rtl}
+.today{position:absolute;top:-22px;bottom:0;width:2px;background:var(--red)}
+.today b{position:absolute;top:-2px;left:4px;font-size:10.5px;color:var(--red);white-space:nowrap}
+.cd{font-size:13px;font-weight:700;background:var(--yel);border:2px solid var(--ink);border-radius:8px;padding:2px 10px}
+/* campaign cards */
+.camp{display:grid;grid-template-columns:300px 1fr;gap:18px;margin-top:18px;background:#fff;border:2px solid var(--ink);border-radius:14px;box-shadow:var(--sh);overflow:hidden}
+.side{padding:16px 18px;border-inline-end:2px solid var(--ink);background:#fffaf0}
+.tag{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;color:#fff;font-weight:900;font-size:18px;border:2px solid var(--ink);margin-inline-end:8px;vertical-align:middle}
+.side h3{font-size:18px;font-weight:900;display:inline;vertical-align:middle}
+.side p{margin-top:8px;font-size:13px}
+.lbl{display:block;font-size:11.5px;font-weight:700;color:var(--mut);margin-top:10px}
+.main{padding:14px 18px 16px;min-width:0}
+.live{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.m{border:1.5px solid #e2d7c4;border-radius:10px;padding:8px 10px}
+.m .l{font-size:11.5px;color:var(--mut);font-weight:600}.m .v{font-size:20px;font-weight:800}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:5px}
+.wait{border:2px dashed #cbbfa9;border-radius:10px;padding:12px;color:var(--mut);font-size:13px}
+.media{display:flex;gap:10px;overflow-x:auto;padding:12px 0 4px}
+.mc{flex:0 0 108px;font-size:11.5px}
+.mc .im{width:108px;height:150px;border-radius:9px;border:2px solid var(--ink);background:#efe6d6 center/cover no-repeat;display:grid;place-items:center;color:var(--mut);font-weight:700;text-align:center;padding:6px;position:relative}
+.mc .im a{position:absolute;inset:0}
+.mc b{display:block;margin-top:4px;line-height:1.25}
+.mc .d{color:var(--mut)}
+.st{display:inline-block;border-radius:6px;padding:1px 6px;font-size:10.5px;font-weight:700;margin-top:3px}
+.s-ok{background:#d9f1e4;color:#1d6b46}.s-ap{background:#fde9c4;color:#8a5a00}.s-ed{background:#e5e1fb;color:#4a3d9c}.s-ms{background:#fbd9d4;color:#9b2c1d}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:10px}
+th{text-align:start;font-size:11.5px;color:var(--mut);font-weight:700;border-bottom:1.5px solid #e2d7c4;padding:5px 6px}
+td{border-bottom:1px solid #f0e8da;padding:5px 6px;vertical-align:middle}
+td.n,th.n{text-align:end}
+.th{width:34px;height:42px;border-radius:5px;object-fit:cover;vertical-align:middle;border:1px solid #ccc}
+.paused{color:var(--mut)}
+details summary{cursor:pointer;font-size:12.5px;font-weight:700;margin-top:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-top:10px}
+.foot{font-size:12px;color:var(--mut);margin-top:22px}
+.mc .im{cursor:pointer}.mc .im:hover{outline:3px solid var(--yel)}
+.mc .play{position:absolute;bottom:6px;left:6px;background:rgba(0,0,0,.65);color:#fff;border-radius:12px;font-size:10.5px;padding:1px 7px}
+.rv{display:flex;gap:4px;align-items:center;margin-top:3px;font-size:10.5px;font-weight:700;flex-wrap:wrap}
+.rv .y{background:#d9f1e4;color:#1d6b46;border-radius:6px;padding:1px 6px}.rv .n{background:#fbd9d4;color:#9b2c1d;border-radius:6px;padding:1px 6px}.rv .c{background:#eee;border-radius:6px;padding:1px 6px}
+.th{cursor:pointer}
+.revsum{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px}
+.revsum b{border:2px solid var(--ink);border-radius:20px;padding:2px 10px;background:#fff}
+#lb{position:fixed;inset:0;background:rgba(20,20,20,.82);display:none;z-index:50;padding:24px}
+#lb.on{display:grid;place-items:center}
+.lbw{background:#fff;border:2px solid var(--ink);border-radius:16px;box-shadow:var(--sh);width:min(1100px,100%);max-height:calc(100vh - 48px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,1fr);overflow:hidden}
+.lbm{background:#111;display:grid;place-items:center;position:relative;min-height:420px}
+.lbm video,.lbm img{max-width:100%;max-height:calc(100vh - 52px);display:block}
+.lbm .nav{position:absolute;top:50%;transform:translateY(-50%);background:#fff;border:2px solid var(--ink);border-radius:50%;width:36px;height:36px;font-size:18px;cursor:pointer}
+.lbm .nav.p{right:10px}.lbm .nav.n{left:10px}.lbm .cnt{position:absolute;bottom:8px;color:#fff;font-size:12px}
+.lbp{padding:18px;overflow:auto;max-height:calc(100vh - 52px)}
+.lbp h3{font-size:18px;font-weight:900}.lbp .x{float:left;border:2px solid var(--ink);background:#fff;border-radius:8px;cursor:pointer;font:700 14px Rubik;padding:2px 10px}
+.bt{display:flex;gap:8px;margin:14px 0 6px}
+.bt button{flex:1;border:2px solid var(--ink);border-radius:10px;padding:9px;font:700 14px Rubik;cursor:pointer;background:#fff}
+.bt button.ya.on{background:#2E9E6A;color:#fff}.bt button.na.on{background:#E05A47;color:#fff}
+.bt button:disabled{opacity:.45;cursor:not-allowed}
+.notes{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.note{border:1.5px solid #e2d7c4;border-radius:10px;padding:8px 10px;font-size:13px}.note .w{font-size:11px;color:var(--mut);margin-bottom:2px}
+textarea{width:100%;min-height:70px;border:2px solid var(--ink);border-radius:10px;padding:8px;font:14px Rubik;margin-top:10px;resize:vertical}
+input.nm{width:100%;border:2px solid var(--ink);border-radius:10px;padding:7px 9px;font:14px Rubik;margin-top:8px}
+.send{margin-top:8px;border:2px solid var(--ink);border-radius:10px;padding:8px 16px;font:700 14px Rubik;background:var(--yel);cursor:pointer}
+.lock{background:#fff7d6;border:1.5px dashed #c9a400;border-radius:10px;padding:8px 10px;font-size:12.5px;margin-top:10px}
+.svst{font-size:11.5px;color:var(--mut);margin-top:6px;min-height:16px}
+@media (max-width:900px){.lbw{grid-template-columns:1fr;overflow:auto}.lbp{max-height:none}.lbm{min-height:260px}.lbm video,.lbm img{max-height:55vh}#lb{padding:8px}}
+@media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.camp{grid-template-columns:1fr}.side{border-inline-end:0;border-bottom:2px solid var(--ink)}.main{padding:12px 14px}.live{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr}.days{font-size:8px}.dl{font-size:9.5px}}
+</style></head><body>
+<header>
+  <div class="logo">G</div>
+  <div><h1>GA-DE · תוכנית ינואר 2027 · ארה״ב</h1><div class="sub">מה רץ, למי זה מוצג, איזו מדיה, ואיך זה הולך. מתעדכן לבד ב־07:00 וב־22:00.</div></div>
+  <div class="links"><a href="./">לדשבורד המלא ←</a></div>
+</header>
+
+<div class="bar">
+  <div class="seg" id="win"></div>
+  <span class="fresh" id="fresh"></span>
+</div>
+
+<div class="kpis" id="kpis"></div>
+
+<div class="box">
+  <h2>לוח ינואר <small id="cdown"></small></h2>
+  <div class="tl" id="tl"></div>
+  <div class="legend"><span><i class="dot" style="background:#b32a63"></i>A · קהל חדש</span><span><i class="dot" style="background:#6b4a59"></i>C · מי שכבר מכירה אותנו (+ מייל ו־SMS)</span><span><i class="dot" style="background:#e07aa3"></i>B · אאוטלט, כל החודש</span></div>
+</div>
+
+<div class="box" style="padding:12px 18px"><div class="revsum" id="revsum"></div></div>
+<div id="camps"></div>
+
+<div class="two">
+  <div class="box" id="google"></div>
+  <div class="box" id="mail"></div>
+</div>
+
+<div class="foot" id="foot"></div>
+<div id="lb" role="dialog" aria-modal="true"><div class="lbw"><div class="lbm" id="lbm"></div><div class="lbp" id="lbp"></div></div></div>
+
+<script>
+const M={};
+const P={"updated":"24.12.2026","month":"2027-01","targets":{"metaRoas":2.2},"deals":[{"d1":1,"d2":4,"name":"פריט שני 50%","c":"C"},{"d1":3,"d2":31,"name":"WINTER IN COLOR + TRUE COLOR","c":"A"},{"d1":5,"d2":31,"name":"IDYLLIC קונסילר וברונזר","c":"A"},{"d1":5,"d2":28,"name":"$99 = $25 הנחה","c":"A"},{"d1":6,"d2":7,"name":"LIP $35","c":"C"},{"d1":10,"d2":11,"name":"EYE $35","c":"C"},{"d1":15,"d2":18,"name":"FLASH35 · MLK","c":"AC"},{"d1":20,"d2":21,"name":"SKIN","c":"C"},{"d1":24,"d2":25,"name":"GOLD $110","c":"C"},{"d1":28,"d2":31,"name":"משלוח חינם","c":"C"}],"camps":[{"key":"A","color":"#b32a63","name":"מכירות לקהל חדש","what":"הקמפיין הראשי. מביא לקוחות חדשות עם סרטונים ומוצרי הדגל של החודש.","who":"נשים בארה״ב שעוד לא קנו מאיתנו. הקהל רחב, ומטא בוחרת לבד למי להראות.","not":"מי שכבר קנתה (כל רשימות הרוכשות)","budget":"$84 ליום","goal":"ROAS 1.3 ומעלה · עלות לקוחה חדשה עד $85","roasTarget":1.3,"match":"A\\+ Sales|TRUE COLOR|GADE_US_A","media":[{"f":"conc.jpg","t":"IDYLLIC קונסילר · סרטון סיבל","d":"5–31.1","s":"ok","url":"https://drive.google.com/file/d/1AsWxj_KbY4YLu16neRddWIEj0_vJRBxg/view","k":"A-conc","v":"v/conc.mp4"},{"f":"bronz.jpg","t":"IDYLLIC ברונזר · סרטון סיבל","d":"5–31.1","s":"ok","url":"https://drive.google.com/file/d/1Jib03DDW0JMUvEu2stbTDzYfNIdtYs56/view","k":"A-bronz","v":"v/bronz.mp4"},{"f":"ig04.jpg","t":"סטיק סומק","d":"3–31.1","s":"ok","k":"A-ig04","v":"v/ig04.mp4"},{"f":"cr01.jpg","t":"WINTER IN COLOR","d":"3–31.1","s":"ap","k":"A-cr01","v":"v/cr01.mp4"},{"f":"destglow.jpg","t":"GLOW FX Destination Glow","d":"3–31.1","s":"ap","k":"A-destglow","v":"v/destglow.mp4"},{"f":"blushswatch.jpg","t":"GLOW FX סווטץ׳ סומק","d":"3–31.1","s":"ap","k":"A-blushswatch","v":"v/blushswatch.mp4"},{"f":"blushcont.jpg","t":"Blush x Contour","d":"3–31.1","s":"ap","k":"A-blushcont","v":"v/blushcont.mp4"},{"f":"g/t01.jpg","t":"TRUE COLOR קרוסלה · $19 או 2 ב-$40 (חדש)","d":"3–31.1","s":"ap","k":"A-tc_0","g":["g/t01.jpg","g/t02.jpg","g/t03.jpg","g/t04.jpg","g/t05.jpg"],"url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"f":"cr03p.jpg","t":"TRUE COLOR סווטצ׳ים · קוצר ל-12 שנ׳ + כרטיס מחיר","d":"3–31.1","s":"ap","k":"A-cr03","v":"v/cr03p.mp4","url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"f":"g/j04.jpg","t":"באנר $25 OFF $99+ · 2 גרסאות (חדש)","d":"5–28.1","s":"ap","k":"A-banner99","g":["g/j04.jpg","g/j05.jpg"],"url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"k":"A-aquaoil","f":"aquaoil.jpg","v":"v/aquaoil.mp4","t":"AQUA JOLT OIL-FREE · סרטון EN משרון (חדש)","d":"כל החודש","s":"ap"},{"k":"A-aquanight","f":"aquanight.jpg","v":"v/aquanight.mp4","t":"AQUA JOLT NIGHT · סרטון EN משרון (רזולוציה נמוכה 496px)","d":"כל החודש","s":"ap"},{"k":"A-skinf98","f":"g/j10.jpg","g":["g/j10.jpg","g/j10_st.jpg"],"t":"SKINFINITY 98% · עוצב מחדש באנגלית","d":"כל החודש","s":"ap","url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"f":"selfielook.jpg","t":"FLASH35 · SELFIE Get The Look","d":"15–18.1","s":"ms","k":"A-selfielook","v":"v/selfielook.mp4"}]},{"key":"B","color":"#e07aa3","name":"אאוטלט","what":"קטלוג דינמי של מוצרי האאוטלט, עד 60% הנחה. מטא מציגה לכל אחת את המוצרים שמתאימים לה.","who":"קהל רחב בארה״ב.","not":"מי שקנתה ב־7 הימים האחרונים · מוצרים עם מלאי נמוך","budget":"$19 ליום (תקרה $30)","goal":"רווחי על המכירה הראשונה","roasTarget":null,"match":"OUTLET","media":[{"f":"cr17.jpg","t":"קרוסלת אאוטלט דינמית","d":"כל החודש","s":"ok","k":"B-cr17","g":["g/cr17.jpg"]}]},{"key":"C","color":"#6b4a59","name":"מי שכבר מכירה אותנו","what":"תזכורת ומבצעי 48 שעות. התקציב עולה רק בימי מבצע.","who":"ביקרה באתר ב־30 יום, הוסיפה לעגלה, התחילה קופה, הגיבה באינסטגרם, ולקוחות קיימות.","not":"מי שקנתה ב־30 הימים האחרונים","budget":"$10 ליום, יותר בימי מבצע","goal":"ROAS 2.5 ומעלה","roasTarget":2.5,"match":"GADE_US_C|\\bRT\\b|retarget|ריטרג","media":[{"f":"client.jpg","t":"פריט שני 50%","d":"1–4.1","s":"ok","k":"C-client","v":"v/client.mp4"},{"f":"","t":"מתנה מעל $99 (VITALAGE לא באתר, חלופה CB2 / GOLD 3ML)","d":"1–5.1","s":"ms","k":"C-gift99"},{"f":"g/j04.jpg","t":"באנר $25 OFF $99+ (CR13) · חדש","d":"5–28.1","s":"ap","k":"C-banner99","g":["g/j04.jpg","g/j05.jpg"],"url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"f":"g/t01.jpg","t":"TRUE COLOR $19 / 2 ב-$40 · מוצר משלים (חדש)","d":"3–31.1","s":"ap","k":"C-tc","g":["g/t01.jpg","g/t02.jpg","g/t03.jpg","g/t04.jpg","g/t05.jpg"],"url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"f":"lipliner35.jpg","t":"LIP DUO · עיפרון EVERLASTING + כרטיס $35","d":"6–7.1","s":"ap","k":"C-lipliner","v":"v/lipliner35.mp4"},{"k":"C-lipduo","f":"g/j08.jpg","t":"LIP DUO $35 · באנר (חדש)","d":"6–7.1","s":"ap","url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"f":"mascara35.jpg","t":"EYE DUO · מסקרות (קוצר ל-14 שנ׳) + כרטיס $35","d":"10–11.1","s":"ap","k":"C-mascara","v":"v/mascara35.mp4"},{"k":"C-eyeduo-int","f":"eyeduo_int.jpg","v":"v/eyeduo_int.mp4","t":"EYE DUO · INTENSE EYELINER 24H משרון + כרטיס $35","d":"10–11.1","s":"ap"},{"k":"C-eyeduo","f":"g/j07.jpg","t":"EYE DUO $35 · באנר (חדש)","d":"10–11.1","s":"ap","url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"f":"selfieswatch.jpg","t":"FLASH35 · סווטץ׳","d":"15–18.1","s":"ms","k":"C-selfieswatch","v":"v/selfieswatch.mp4"},{"f":"g/j01.jpg","t":"FLASH35 · 3 באנרים 35% (חדש)","d":"15–18.1","s":"ap","k":"C-flash35","g":["g/j01.jpg","g/j02.jpg","g/j03.jpg"],"url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"k":"C-flash35v","f":"flash_aqua.jpg","v":"v/flash_aqua.mp4","t":"FLASH35 · סרטון AQUA JOLT + כרטיס 35%","d":"15–18.1","s":"ap"},{"f":"","t":"FLASH35 הקלטת קופה (CR14)","d":"15–18.1","s":"ms","k":"C-cr14"},{"f":"hydra.jpg","t":"SKIN · HYDRA SUBLIME","d":"20–21.1","s":"ap","k":"C-hydra","g":["hydra.jpg"]},{"f":"cr08.jpg","t":"SKIN ROUTINE · CR08","d":"20–21.1","s":"ap","k":"C-cr08","v":"v/cr08.mp4"},{"f":"g/j09.jpg","t":"SKIN DUO · HYDRA SUBLIME + ג׳ל ניקוי (חדש)","d":"20–21.1","s":"ap","k":"C-skincard","url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"f":"goldeye.jpg","t":"GOLD PREMIUM קרם עיניים","d":"3–31.1","s":"ap","k":"C-goldeye","v":"v/goldeye.mp4"},{"f":"cr07.jpg","t":"GOLD DUO $110","d":"24–25.1","s":"ap","k":"C-cr07","v":"v/cr07.mp4"},{"f":"cr19_1.jpg","t":"GOLD PREMIUM סטרייקים (CR19)","d":"24–25.1","s":"ap","k":"C-cr19","g":["g/cr19_1.jpg","g/cr19_2.jpg","g/cr19_3.jpg","g/cr19_4.jpg"]},{"f":"longev.jpg","t":"משלוח חינם · ביקורות","d":"28–31.1","s":"ms","k":"C-longev","v":"v/longev.mp4"},{"f":"g/j06.jpg","t":"משלוח חינם $99+ (CR20) · חדש. באתר הסף $149, לעדכן","d":"28–31.1","s":"ap","k":"C-cr20","url":"https://drive.google.com/drive/folders/1dvmOvkN4GbiMNU76c8Mqb5WOt516yd8e"},{"f":"","t":"תיק החודש מעל סכום (סף לא נקבע)","d":"כל החודש","s":"ms","k":"C-bag"}]}],"google":{"name":"גוגל","what":"מי שמחפשת את GA-DE בגוגל, ו־Performance Max עם כל המוצרים (כולל אאוטלט).","who":"מחפשות בגוגל, יוטיוב ו־Shopping בארה״ב."},"mail":{"name":"מייל ו־SMS","what":"JANUARY DEALS: שלושה מיילים בשבוע ב־09:00 שעון ניו יורק, ו־SMS ב־12:00 בימי מבצע.","who":"המנויות ב־Klaviyo. ה־SMS רק למי שאישרה SMS.","plan":[["1.1","פריט שני 50%"],["6.1","LIP DUO $35"],["10.1","EYE DUO $35"],["15.1","FLASH35"],["20.1","SKIN ROUTINE"],["24.1","GOLD DUO"],["28.1","משלוח חינם"]],"count":"14 מיילים · 6 SMS"}};
+const PO=true;
+const RB={"salt":"AtWuY3u7DKZEV66dOMQj3w==","iv":"vop9ugI/nQaxrqzO","ct":"lRRRxxE1p9PfBPJRwh0YlE9lCwwgIfmbUk6QjuBuqySDEfHxV+ZAR/T/vwNSjCxoU2HhEaaILnmsdygxGQhodAlOe7KNWIgfdXcdzAP6MtHoSC16MBWci4PQLCqT6fjkGQ9OlU0569RENTH+TU4l+5mYWG1eYfIVkLUqbB7e+vIV1cCLbbmUE/MAXoEQsc2/vqBhr1uJijCCzPsYFnUJptA4rKS2uF1lSXGeCgBwJW0mhJPnCNCbLvPaPTEGreGatn4YlT3Ggbdma/E7tJjtHZbHMs9sLQuXfZn1fdR5C72sua0D9YTEvux9D9gNlQa6C5329z94joGw6fG+Ixb5OsBxd42gvfRBd/LJaZU=","iter":310000};
+const $=s=>document.querySelector(s);
+const usd=v=>v==null||!isFinite(v)?'—':'$'+Math.round(v).toLocaleString('en-US');
+const x2=v=>v==null||!isFinite(v)?'—':v.toFixed(2);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ST={ok:['s-ok','מוכן'],ap:['s-ap','מחכה לאישור'],ed:['s-ed','צריך עריכה'],ms:['s-ms','חסר']};
+const WINS=PO?[]:[['24','24 שעות'],['7','7 ימים'],['mtd','מתחילת החודש'],['30','30 ימים']].filter(w=>w[0]!=='mtd'||M.mtdN>0).filter(w=>w[0]!=='24'||M.hasHourly);
+let W='7';
+
+function rowsFor(w){ if(w==='24') return M.hours; const n=w==='mtd'?M.mtdN:+w; return M.days.slice(-n); }
+function totals(w){
+  const r=rowsFor(w); let ms=0,mp=0,mv=0,gs=0,gc=0,gv=0,so=0,sr=0;
+  for(const d of r){ms+=d.m[0];mp+=d.m[6];mv+=d.m[7];so+=d.s[0];sr+=d.s[1];
+    for(const k in d.g)gs+=d.g[k][0]; for(const k in d.gc){gc+=d.gc[k][0];gv+=d.gc[k][1];}}
+  return {ms,mp,mv,gs,gc,gv,so,sr};
+}
+function light(v,t){ if(v==null||!t||!isFinite(v)) return ''; const c=v>=t?'var(--grn)':v>=t*0.75?'var(--org)':'var(--red)'; return `<i class="dot" style="background:${c}"></i>`; }
+
+function kpis(){ if(PO){$('#kpis').style.display='none';return;}
+  const t=totals(W), sp=t.ms+t.gs, mer=sp?t.sr/sp:null, mr=t.ms?t.mv/t.ms:null;
+  $('#kpis').innerHTML=[
+    ['מכירות באתר',usd(t.sr),`<span class="num">${t.so}</span> הזמנות (כל המקורות)`],
+    ['הוצאה על פרסום',usd(sp),`מטא <span class="num">${usd(t.ms)}</span> · גוגל <span class="num">${usd(t.gs)}</span>`],
+    ['MER: מכירות לכל $1 פרסום',x2(mer),'כל המכירות באתר חלקי כל ההוצאה'],
+    ['ROAS במטא',light(mr,P.targets.metaRoas)+x2(mr),`<span class="num">${Math.round(t.mp)}</span> רכישות · יעד ${P.targets.metaRoas}`]
+  ].map(k=>`<div class="k"><div class="l">${k[0]}</div><div class="v num">${k[1]}</div><div class="s">${k[2]}</div></div>`).join('');
+}
+
+function timeline(){
+  const [y,mo]=P.month.split('-').map(Number), nd=new Date(Date.UTC(y,mo,0)).getUTCDate();
+  let days='';for(let d=1;d<=nd;d++){const wd=new Date(Date.UTC(y,mo-1,d)).getUTCDay();days+=`<span class="${wd===0||wd===6?'we':''}">${d}</span>`;}
+  const col={A:'#b32a63',C:'#6b4a59',AC:'linear-gradient(90deg,#b32a63,#6b4a59)'};
+  // pack deals into lanes without overlap
+  const lanes=[];for(const d of P.deals){let L=lanes.find(l=>l.every(o=>d.d1>o.d2||d.d2<o.d1));if(!L){L=[];lanes.push(L);}L.push(d);}
+  const pct=d=>(d-1)/nd*100;
+  let html=`<div class="days" style="grid-template-columns:repeat(${nd},1fr)">${days}</div><div class="lanes">`;
+  for(const L of lanes){html+='<div class="lane">'+L.map(d=>`<div class="dl" title="${esc(d.name)} · ${d.d1}–${d.d2}.1" style="left:${pct(d.d1)}%;width:calc(${(d.d2-d.d1+1)/nd*100}% - 3px);background:${col[d.c]||'#888'}">${esc(d.name)}</div>`).join('')+'</div>';}
+  // today marker in ET
+  const et=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  const [ty,tm,td]=et.split('-').map(Number);
+  if(ty===y&&tm===mo){html+=`<div class="today" style="left:${(td-0.5)/nd*100}%"><b>היום</b></div>`;$('#cdown').textContent='';}
+  else{const diff=Math.round((Date.UTC(y,mo-1,1)-Date.UTC(ty,tm-1,td))/864e5);
+    $('#cdown').innerHTML=diff>0?`<span class="cd">מתחיל בעוד ${diff} ימים</span>${PO?'':' · עד אז המספרים למטה הם של הקמפיינים שרצים עכשיו'}`:'החודש הסתיים';}
+  $('#tl').innerHTML=html+'</div>';
+}
+
+function mediaThumb(m){
+  if(!m) return '<span class="th" style="display:inline-block;background:#efe6d6"></span>';
+  const src=m.t==='v'?(m.p||''):Array.isArray(m.s)?m.s[0]:m.s;
+  return src?`<img class="th" src="${esc(src)}" loading="lazy" alt="">`:'<span class="th" style="display:inline-block;background:#efe6d6"></span>';
+}
+
+function campCard(c){
+  const re=new RegExp(c.match,'i'), rows=PO?[]:(M.camp[W]||[]).filter(r=>re.test(r[1]));
+  let sp=0,pu=0,va=0,cl=0,im=0;for(const r of rows){sp+=r[4];im+=r[5];cl+=r[6];pu+=r[9];va+=r[10];}
+  const roas=sp?va/sp:null, cpa=pu?sp/pu:null;
+  const live=PO?'':rows.length?`<div class="live">
+     <div class="m"><div class="l">הוצאה</div><div class="v num">${usd(sp)}</div></div>
+     <div class="m"><div class="l">רכישות</div><div class="v num">${Math.round(pu)}</div></div>
+     <div class="m"><div class="l">הכנסה (מטא)</div><div class="v num">${usd(va)}</div></div>
+     <div class="m"><div class="l">ROAS${c.roasTarget?' · יעד '+c.roasTarget:''}</div><div class="v num">${light(roas,c.roasTarget)}${x2(roas)}</div></div>
+     <div class="m"><div class="l">עלות לרכישה</div><div class="v num">${usd(cpa)}</div></div></div>
+     <div class="sub" style="margin-top:6px">נמדד על: ${rows.map(r=>`<bdi>${esc(r[1])}</bdi>`).join(' · ')}</div>`
+    :`<div class="wait">טרם עלה, או שלא היתה הוצאה בטווח הזה. המספרים יופיעו כאן לבד מהרענון הראשון אחרי שהקמפיין עולה.</div>`;
+  const ads=PO?[]:(M.adsP[W]||[]).filter(a=>re.test(a[2]));
+  const adt=ads.length?`<details ${ads.length<=6?'open':''}><summary>מודעות בקמפיין (${ads.length})</summary><table><thead><tr><th></th><th>מודעה</th><th class="n">הוצאה</th><th class="n">רכישות</th><th class="n">ROAS</th></tr></thead><tbody>${
+      ads.map(a=>{const st=M.adStatus[a[0]]||a[3];const k='ad-'+a[0];if(a[4])IDX[k]={k,t:a[1],d:'מודעה פעילה במטא',ad:a[4],s:null};return `<tr class="${st==='ACTIVE'?'':'paused'}"><td ${a[4]?`data-k="${k}"`:''}>${mediaThumb(a[4])}</td><td><bdi>${esc(a[1])}</bdi>${st==='ACTIVE'?'':' · <small>מושהית</small>'}</td><td class="n num">${usd(a[5])}</td><td class="n num">${Math.round(a[9])}</td><td class="n num">${a[5]?x2(a[10]/a[5]):'—'}</td></tr>`}).join('')}</tbody></table></details>`:'';
+  const media=c.media.map(m=>{IDX[m.k]=m;return `<div class="mc"><div class="im" data-k="${m.k}" role="button" tabindex="0" style="${m.f?`background-image:url('media/plan/${m.f}')`:''}">${m.f?'':'עוד אין'}${m.v?'<span class="play">▶ וידאו</span>':m.g&&m.g.length>1?`<span class="play">${m.g.length} תמונות</span>`:''}</div><b>${esc(m.t)}</b><span class="d num">${m.d}</span><br><span class="st ${ST[m.s][0]}">${ST[m.s][1]}</span><div class="rv" data-rv="${m.k}">${rvChips(m.k)}</div></div>`}).join('');
+  return `<section class="camp">
+    <div class="side"><span class="tag" style="background:${c.color}">${c.key}</span><h3>${esc(c.name)}</h3>
+      <p>${esc(c.what)}</p>
+      <span class="lbl">מי רואה</span><div>${esc(c.who)}</div>
+      <span class="lbl">מי לא רואה</span><div>${esc(c.not)}</div>
+      <span class="lbl">תקציב</span><div>${esc(c.budget)}</div>
+      <span class="lbl">יעד</span><div>${esc(c.goal)}</div></div>
+    <div class="main">${live}
+      <div class="lbl" style="margin-top:${PO?0:14}px">המדיה המתוכננת לינואר</div><div class="media">${media}</div>${adt}</div></section>`;
+}
+
+function google(){ if(PO){$('#google').innerHTML=`<h2>${esc(P.google.name)} <small>${esc(P.google.who)}</small></h2><div>${esc(P.google.what)}</div>`;return;}
+  const r=rowsFor(W), g={};
+  for(const d of r){for(const k in d.g){(g[k]=g[k]||[0,0,0])[0]+=d.g[k][0];} for(const k in d.gc){(g[k]=g[k]||[0,0,0]);g[k][1]+=d.gc[k][0];g[k][2]+=d.gc[k][1];}}
+  const rows=Object.entries(g).filter(e=>e[1][0]>0||e[1][1]>0).sort((a,b)=>b[1][0]-a[1][0]);
+  $('#google').innerHTML=`<h2>${esc(P.google.name)} <small>${esc(P.google.who)}</small></h2><div>${esc(P.google.what)}</div>
+   ${rows.length?`<table><thead><tr><th>קמפיין</th><th class="n">הוצאה</th><th class="n">רכישות</th><th class="n">ROAS</th></tr></thead><tbody>${rows.map(([k,v])=>`<tr><td><bdi>${esc(k)}</bdi></td><td class="n num">${usd(v[0])}</td><td class="n num">${v[1].toFixed(1)}</td><td class="n num">${v[0]?x2(v[2]/v[0]):'—'}</td></tr>`).join('')}</tbody></table>`:'<div class="wait" style="margin-top:10px">אין הוצאה בגוגל בטווח הזה.</div>'}
+   <div class="sub" style="margin-top:8px">רכישות לפי גוגל (פעולת ההמרה PURCH). חלק מהן נספרות גם במטא.</div>`;
+}
+function mail(){
+  const m=P.mail;
+  $('#mail').innerHTML=`<h2>${esc(m.name)} <small>${esc(m.count)}</small></h2><div>${esc(m.what)}</div><span class="lbl">מי מקבלת</span><div>${esc(m.who)}</div>
+   <table><thead><tr><th>תאריך</th><th>הנושא</th></tr></thead><tbody>${m.plan.map(p=>`<tr><td class="num">${p[0]}</td><td>${esc(p[1])}</td></tr>`).join('')}</tbody></table>
+   ${PO?'':'<div class="sub" style="margin-top:8px">ההזמנות שמגיעות מהמיילים נכללות ב״מכירות באתר״ למעלה.</div>'}`;
+}
+
+function render(){
+  $('#win').innerHTML=WINS.map(w=>`<button class="${w[0]===W?'on':''}" data-w="${w[0]}">${w[1]}</button>`).join('');
+  kpis(); $('#camps').innerHTML=P.camps.map(campCard).join(''); google(); if(typeof paintChips==='function'&&window.__rdy)paintChips(); window.__rdy=1;
+}
+$('#win').addEventListener('click',e=>{const b=e.target.closest('button');if(b){W=b.dataset.w;render();}});
+if(PO){document.querySelector('.bar').style.display='none';document.querySelector('header .sub').textContent='מה רץ, למי זה מוצג ואיזו מדיה. לחיצה על כל תמונה או סרטון פותחת אותם, עם אישור והערות.';document.querySelector('header .links').style.display='none';}
+const il=PO?'':new Intl.DateTimeFormat('he-IL',{timeZone:'Asia/Jerusalem',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'}).format(new Date(M.pulled&&M.pulled.meta?M.pulled.meta:M.generated));
+if(!PO)$('#fresh').textContent=`רענון אחרון: ${il} שעון ישראל · מטא עד ${M.fresh.meta} · גוגל עד ${M.fresh.google}`;
+$('#foot').innerHTML=PO?`התוכנית עודכנה ב־${esc(P.updated)}. סטטוס המדיה מתעדכן ידנית.`:`התוכנית עודכנה ב־${esc(P.updated)}. הנתונים: מטא וגוגל דרך Windsor, הזמנות מהאתר דרך Klaviyo. רמזור: ירוק = ביעד, כתום = קרוב, אדום = רחוק מהיעד. סטטוס המדיה מתעדכן ידנית.`;
+/* ---- media viewer + approvals/notes (state: amazon-action-board data branch, same as SOURCE boards) ---- */
+var IDX={};let RS={docs:{}},BUN=null,gi=0,cur=null;
+const b2u=b=>Uint8Array.from(atob(b),c=>c.charCodeAt(0));
+const u2b=u=>{let s='';for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s)};
+const revOf=k=>RS.docs['rev/'+k];const notesOf=k=>Object.entries(RS.docs).filter(([p,v])=>p.startsWith('note/')&&v.k===k).map(e=>e[1]).sort((a,b)=>a.at.localeCompare(b.at));
+function rvChips(k){const r=revOf(k),n=notesOf(k).length;return (r&&r.st==='y'?'<span class="y">✓ מאושר</span>':r&&r.st==='n'?'<span class="n">✗ לא מאושר</span>':'')+(n?`<span class="c">💬 ${n}</span>`:'');}
+function paintChips(){document.querySelectorAll('[data-rv]').forEach(e=>e.innerHTML=rvChips(e.dataset.rv));
+  const all=P.camps.flatMap(c=>c.media);let y=0,n=0,o=0;for(const m of all){const r=revOf(m.k);if(r&&r.st==='y')y++;else if(r&&r.st==='n')n++;else o++;}
+  const nn=Object.keys(RS.docs).filter(p=>p.startsWith('note/')).length;
+  $('#revsum').innerHTML=`<span style="font-weight:800">אישור מדיה:</span><b style="background:#d9f1e4">מאושר ${y}</b><b style="background:#fbd9d4">לא מאושר ${n}</b><b>עוד לא נבדק ${o}</b><b>הערות ${nn}</b><span class="sub">לחיצה על תמונה פותחת אותה, ושם מאשרים ומוסיפים הערה.</span>${BUN?'':'<span class="sub" style="color:#9b2c1d">· כדי לאשר ולהעיר צריך לפתוח את הקישור המלא שקיבלתם</span>'}`;
+  if(cur)panel();}
+let kp=null;const dkey=()=>kp||=crypto.subtle.importKey('raw',b2u(BUN.dataKey),'AES-GCM',false,['encrypt','decrypt']);
+const GH=()=>({Authorization:'Bearer '+BUN.token,Accept:'application/vnd.github+json'});const API=()=>`https://api.github.com/repos/${BUN.repo}/contents/${BUN.file}`;
+async function pull(){const r=await fetch(API()+'?ref=data&t='+Date.now(),{headers:GH(),cache:'no-store'});if(r.status===404)return{sha:null,docs:{}};if(!r.ok)throw new Error('pull '+r.status);
+  const j=await r.json(),o=JSON.parse(new TextDecoder().decode(b2u(j.content.replace(/\n/g,''))));
+  const d=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b2u(o.iv)},await dkey(),b2u(o.ct))));return{sha:j.sha,docs:d.docs||{}};}
+async function put(path,val){for(let a=0;a<6;a++){const c=await pull();const next={...c.docs};if(val===null)delete next[path];else next[path]=val;
+  const iv=crypto.getRandomValues(new Uint8Array(12));const ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},await dkey(),new TextEncoder().encode(JSON.stringify({docs:next}))));
+  const body={message:'gade plan review',branch:'data',content:u2b(new TextEncoder().encode(JSON.stringify({v:1,iv:u2b(iv),ct:u2b(ct)})))};if(c.sha)body.sha=c.sha;
+  const r=await fetch(API(),{method:'PUT',headers:{...GH(),'Content-Type':'application/json'},body:JSON.stringify(body)});
+  if(r.ok){RS.docs=next;paintChips();return}if(r.status===409||r.status===422){await new Promise(z=>setTimeout(z,300+Math.random()*700));continue}throw new Error('put '+r.status)}throw new Error('conflict')}
+async function unlock(lk){const e=RB;const base=await crypto.subtle.importKey('raw',new TextEncoder().encode('link:'+lk),'PBKDF2',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b2u(e.salt),iterations:e.iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b2u(e.iv)},key,b2u(e.ct))));}
+async function refreshRev(){if(!BUN||document.hidden)return;try{const c=await pull();if(JSON.stringify(c.docs)!==JSON.stringify(RS.docs)){RS.docs=c.docs;paintChips()}}catch(e){}}
+function mediaHtml(m){
+  if(m.ad){const a=m.ad;if(a.t==='v')return `<video src="${esc(a.s)}" controls autoplay playsinline ${a.p?`poster="${esc(a.p)}"`:''}></video>`;const arr=Array.isArray(a.s)?a.s:[a.s];return galHtml(arr)}
+  if(m.v)return `<video src="media/plan/${m.v}" controls autoplay playsinline poster="media/plan/${m.f}"></video>`;
+  if(m.g)return galHtml(m.g.map(x=>'media/plan/'+x));
+  if(m.f)return galHtml(['media/plan/'+m.f]);
+  return '<div style="color:#fff;padding:40px;text-align:center">המדיה הזו עוד לא קיימת</div>';}
+let GAL=[];function galHtml(arr){GAL=arr;gi=Math.min(gi,arr.length-1);return `<img src="${esc(arr[gi])}" alt="">${arr.length>1?`<button class="nav p" data-g="-1" aria-label="הקודמת">›</button><button class="nav n" data-g="1" aria-label="הבאה">‹</button><span class="cnt">${gi+1} / ${arr.length}</span>`:''}`;}
+function panel(){const m=IDX[cur];if(!m)return;const r=revOf(cur),ns=notesOf(cur),dis=BUN?'':'disabled';
+  $('#lbp').innerHTML=`<button class="x" id="lbx">סגירה ✕</button><h3>${esc(m.t)}</h3><div class="sub num">${esc(m.d||'')}</div>${m.s?`<span class="st ${ST[m.s][0]}">${ST[m.s][1]}</span>`:''}
+   ${m.url?`<div style="margin-top:6px"><a href="${m.url}" target="_blank" rel="noopener">הקובץ המקורי בדרייב ↗</a></div>`:''}
+   <div class="bt"><button class="ya ${r&&r.st==='y'?'on':''}" data-st="y" ${dis}>✓ מאושר</button><button class="na ${r&&r.st==='n'?'on':''}" data-st="n" ${dis}>✗ לא מאושר</button></div>
+   ${r?`<div class="sub">${r.st==='y'?'אושר':'לא אושר'} ע״י ${esc(r.by)} · ${new Date(r.at).toLocaleString('he-IL',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})}</div>`:''}
+   <div class="notes">${ns.map(n=>`<div class="note"><div class="w">${esc(n.by)} · ${new Date(n.at).toLocaleString('he-IL',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})}</div>${esc(n.text).replace(/\n/g,'<br>')}</div>`).join('')||'<div class="sub">אין הערות עדיין.</div>'}</div>
+   ${BUN?`<input class="nm" id="nm" placeholder="השם שלך" value="${esc(localStorage.getItem('gade_plan_name')||'')}"><textarea id="tx" placeholder="הוספת הערה…"></textarea><button class="send" id="snd">הוספת הערה</button><div class="svst" id="svst"></div>`
+   :'<div class="lock">צפייה בלבד. כדי לאשר ולהוסיף הערות פותחים את הקישור המלא שנשלח אליכם.</div>'}`;}
+function openLb(k){const m=IDX[k];if(!m)return;cur=k;gi=0;$('#lbm').innerHTML=mediaHtml(m);panel();$('#lb').classList.add('on');document.body.style.overflow='hidden';}
+function closeLb(){$('#lb').classList.remove('on');$('#lbm').innerHTML='';cur=null;document.body.style.overflow='';}
+function who(){let n=($('#nm')&&$('#nm').value.trim())||localStorage.getItem('gade_plan_name')||'';if(!n){n=(prompt('מה השם שלך? (יופיע ליד האישור וההערה)')||'').trim();}if(n)localStorage.setItem('gade_plan_name',n);return n;}
+document.addEventListener('click',async e=>{
+  const t=e.target.closest('[data-k]');if(t&&!e.target.closest('#lb')){openLb(t.dataset.k);return;}
+  if(e.target.id==='lb'||e.target.id==='lbx'){closeLb();return;}
+  const g=e.target.closest('[data-g]');if(g){gi=(gi+ +g.dataset.g+GAL.length)%GAL.length;$('#lbm').innerHTML=galHtml(GAL);return;}
+  const b=e.target.closest('[data-st]');if(b&&BUN){const by=who();if(!by)return;const r=revOf(cur);const st=b.dataset.st;
+    $('#lbp').querySelectorAll('[data-st]').forEach(x=>x.disabled=true);try{await put('rev/'+cur,r&&r.st===st?null:{st,by,at:new Date().toISOString()})}catch(err){alert('השמירה נכשלה: '+err.message)}panel();return;}
+  if(e.target.id==='snd'&&BUN){const tx=$('#tx').value.trim();if(!tx)return;const by=who();if(!by)return;const k=cur;e.target.disabled=true;$('#svst').textContent='שומר…';
+    try{await put('note/'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),{k,by,text:tx,at:new Date().toISOString()});}catch(err){$('#svst').textContent='השמירה נכשלה: '+err.message;e.target.disabled=false;return;}}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)closeLb();if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.k)openLb(e.target.dataset.k);});
+timeline(); mail(); render(); paintChips();
+(async()=>{const lk=(location.hash.match(/k=([A-Za-z0-9]+)/)||[])[1]||sessionStorage.getItem('gade_plan_k');
+  if(!lk||!RB)return;try{BUN=await unlock(lk);sessionStorage.setItem('gade_plan_k',lk);const c=await pull();RS.docs=c.docs;paintChips();setInterval(refreshRev,20000);}catch(e){BUN=null;paintChips();}})();
+</script></body></html>
